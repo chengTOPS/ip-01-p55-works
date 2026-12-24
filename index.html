@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ip-01-p55-works · 抽象构成海报作品索引</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F2F0EB'/%3E%3Ccircle cx='24' cy='24' r='14' fill='none' stroke='%2314' stroke-width='3'/%3E%3Crect x='32' y='32' width='20' height='20' fill='none' stroke='%2314' stroke-width='3'/%3E%3C/svg%3E" />
+    <style>
+      :root {
+        --paper: #F2F0EB;
+        --ink: #141414;
+        --red: #D2583A;
+        --muted: #6B6660;
+        --line: rgba(20, 20, 20, 0.16);
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        min-height: 100vh;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 20px 48px;
+      }
+      header {
+        width: 100%;
+        max-width: 760px;
+        margin-bottom: 26px;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--muted);
+        margin-bottom: 10px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: clamp(26px, 4.4vw, 40px);
+        letter-spacing: 0.02em;
+        font-weight: 700;
+        line-height: 1.15;
+      }
+      header p {
+        margin: 0;
+        font-size: 13px;
+        line-height: 1.7;
+        color: var(--muted);
+        max-width: 560px;
+      }
+      .rule {
+        width: 44px;
+        height: 3px;
+        background: var(--red);
+        margin: 14px 0 0;
+      }
+      main {
+        width: 100%;
+        max-width: 760px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+      }
+      a.card {
+        display: block;
+        text-decoration: none;
+        color: inherit;
+        background: #FBFAF7;
+        border: 1px solid var(--line);
+        border-left: 4px solid var(--ink);
+        padding: 22px 22px 20px;
+        transition: transform 0.16s ease, box-shadow 0.16s ease, border-left-color 0.16s ease;
+      }
+      a.card:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 12px 26px rgba(20, 20, 20, 0.12);
+        border-left-color: var(--red);
+      }
+      .num {
+        font-family: Georgia, "Times New Roman", serif;
+        font-size: 13px;
+        letter-spacing: 0.16em;
+        color: var(--red);
+      }
+      .card h2 {
+        margin: 8px 0 6px;
+        font-size: 19px;
+        letter-spacing: 0.01em;
+      }
+      .card p {
+        margin: 0 0 16px;
+        font-size: 12.5px;
+        line-height: 1.7;
+        color: var(--muted);
+        min-height: 63px;
+      }
+      .go {
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        color: var(--ink);
+        border-bottom: 1px solid var(--ink);
+        padding-bottom: 2px;
+      }
+      a.card:hover .go {
+        color: var(--red);
+        border-color: var(--red);
+      }
+      footer {
+        width: 100%;
+        max-width: 760px;
+        margin-top: 26px;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      @media (max-width: 620px) {
+        main { grid-template-columns: 1fr; }
+        .card p { min-height: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="eyebrow">Interactive Programming · p5.js</div>
+      <h1>ABSTRACT COMPOSITION<br />抽象构成海报 · 作品索引</h1>
+      <div class="rule"></div>
+      <p>同一个 380 × 570 竖版构图的两件作品：一件静置，用形状、颜色和位置说话；一件会随你的鼠标推斥、旋转、重组。</p>
+    </header>
+    <main>
+      <a class="card" href="./static/">
+        <div class="num">01 / STATIC</div>
+        <h2>抽象几何构成 · 静态</h2>
+        <p>圆形 / 正方形 / 三角形的抽象拼贴。移动鼠标 X 可改变抽象切割的强度，空格保存海报 PNG。</p>
+        <span class="go">static →</span>
+      </a>
+      <a class="card" href="./dynamic/">
+        <div class="num">02 / DYNAMIC</div>
+        <h2>手动交互海报 · 动态</h2>
+        <p>力场推斥 + 点击重组：移动或拖拽把图形推开并弹性回位；单击图形旋转换形，单击空白整体错位重组。</p>
+        <span class="go">dynamic →</span>
+      </a>
+    </main>
+    <footer>
+      <span>ip-01-p55-works · 互动编程作业</span>
+      <span>Powered by p5.js 2.3.4</span>
+    </footer>
+  </body>
+</html>

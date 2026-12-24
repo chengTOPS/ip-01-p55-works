@@ -1,0 +1,108 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+html, body {
+  min-height: 100%;
+  background: #E8E5DE;
+  color: #141414;
+  font-family: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", Helvetica, Arial, sans-serif;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 18px 12px 24px;
+  box-sizing: border-box;
+}
+main {
+  box-shadow: 0 14px 40px rgba(20, 20, 20, .14), 0 1px 0 rgba(255, 255, 255, .6);
+  line-height: 0;
+}
+canvas {
+  display: block;
+  cursor: crosshair;
+  touch-action: none;
+}
+.controls {
+  width: 380px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.modes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.mode {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 9px 10px;
+  background: rgba(255, 255, 255, .48);
+  border: 1px solid rgba(20, 20, 20, .16);
+  border-left: 3px solid rgba(20, 20, 20, .22);
+  transition: background .18s ease, border-color .18s ease, transform .18s ease;
+}
+.mode.on {
+  background: #FFFDF8;
+  border-color: rgba(20, 20, 20, .5);
+  border-left-color: #D2583A;
+  transform: translateY(-2px);
+}
+.mode .num {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #D2583A;
+}
+.mode b {
+  display: block;
+  font-size: 12px;
+  letter-spacing: .06em;
+}
+.mode small {
+  display: block;
+  margin-top: 3px;
+  font-size: 10px;
+  line-height: 1.45;
+  color: #555;
+}
+.status {
+  min-height: 16px;
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: .02em;
+  color: #6B4B3E;
+  border-left: 2px solid #D2583A;
+  padding-left: 8px;
+}
+.btns {
+  display: flex;
+  gap: 8px;
+}
+.btns button {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #141414;
+  background: transparent;
+  color: #141414;
+  font: inherit;
+  font-size: 11px;
+  letter-spacing: .08em;
+  cursor: pointer;
+  transition: background .16s ease, color .16s ease;
+}
+.btns button:hover {
+  background: #141414;
+  color: #F2F0EB;
+}
+@media (max-width: 420px) {
+  .modes { grid-template-columns: 1fr; }
+  .mode small { font-size: 11px; }
+}

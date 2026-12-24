@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ABSTRACT COMPOSITION · 手动交互海报</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F2F0EB'/%3E%3Ccircle cx='24' cy='24' r='14' fill='none' stroke='%2314' stroke-width='3'/%3E%3Crect x='32' y='32' width='20' height='20' fill='none' stroke='%2314' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="stylesheet" type="text/css" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/p5@2.3.4/lib/p5.js"></script>
+    <!-- p5 2.x 的友好错误检查会 fetch 外部 sketch.js，file:// 下会被 CORS 拦住；关闭即可双击直接打开 -->
+    <script>if (window.p5) p5.disableFriendlyErrors = true;</script>
+  </head>
+  <body>
+    <main></main>
+
+    <div class="controls">
+      <div class="modes">
+        <div class="mode" id="mode-field">
+          <span class="num">01</span>
+          <span><b>力场推斥</b><small>移动鼠标 / 按住拖拽，图形被推开并弹性回位</small></span>
+        </div>
+        <div class="mode" id="mode-click">
+          <span class="num">02</span>
+          <span><b>点击重组</b><small>单击图形旋转换形，单击空白处整体错位重组</small></span>
+        </div>
+      </div>
+      <div class="status" id="status">把鼠标移进海报试试「力场推斥」，再单击试试「点击重组」</div>
+      <div class="btns">
+        <button id="btn-reset" type="button">复位构图</button>
+        <button id="btn-save" type="button">保存 PNG（空格）</button>
+      </div>
+    </div>
+
+    <script src="sketch.js"></script>
+  </body>
+</html>
